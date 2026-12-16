@@ -13,6 +13,11 @@ I build projects around computer vision, document retrieval, and data analytics.
 
 | Project | What to try | Links |
 | --- | --- | --- |
+| **SkillSignal** | Explore skills, seniority, and disclosed salaries in India-eligible remote job listings. | [Live demo](https://manikanta-skillsignal.vercel.app/) · [Code](https://github.com/mani-korada/skillsignal) |
+| **Knowledge Desk** | Ask questions about fictional documents and see PDF page and spreadsheet row citations. | [Live demo](https://manikanta-knowledge-desk.vercel.app/) · [Code](https://github.com/mani-korada/knowledge-desk) |
+| **Agent BI Studio** | Explore revenue changes on fictional sales data, or analyze your own CSV in the browser. | [Live demo](https://manikanta-agent-bi.vercel.app/) · [Code](https://github.com/mani-korada/agent-bi-studio) |
+| **Signal Lab** | Compare signal strategies in a simulated traffic network and try emergency vehicle priority. | [Live demo](https://manikanta-signal-lab.vercel.app/) · [Code](https://github.com/mani-korada/signal-lab) |
+| **Fraud Signal** | Replay simulated payment transactions and inspect why the model flagged them. | [Live demo](https://manikanta-fraud-signal.vercel.app/) · [Code](https://github.com/mani-korada/fraud-signal) |
 | **ShipLens** | Filter synthetic delivery data by city, service level, or month. | [Live dashboard](https://shiplens-kappa.vercel.app/) · [Code](https://github.com/mani-korada/shiplens) |
 | **YOLOv8 object detection** | Detect objects in a sample image or an image you select. Inference runs in the browser. | [Live demo](https://manikanta-yolov8-demo.vercel.app/) · [Code](https://github.com/mani-korada/yolo-object-detection) |
 | **Résumé screening** | Try a fictional résumé and see matching and missing keywords using TF-IDF. | [Live demo](https://manikanta-resume-screening.vercel.app/upload) · [Code](https://github.com/mani-korada/resume-screening-app) |
