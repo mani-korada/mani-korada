@@ -1,11 +1,15 @@
 # Korada Manikanta
 
 **AI & ML Engineer** · B.Tech CSE (AI & ML), 2026  
-Open to entry-level AI/ML engineering and data analyst roles in India. [Live portfolio](https://manikanta-portfolio-blue.vercel.app/) · [Portfolio code](https://github.com/mani-korada/my-portfolio) · [LinkedIn](https://www.linkedin.com/in/mani-kanta-korada)
+Open to entry-level AI/ML engineering and data analyst roles in India.
+
+[**LinkedIn**](https://www.linkedin.com/in/mani-kanta-korada) · [**Live Portfolio**](https://manikanta-portfolio-blue.vercel.app/) · [**Email**](mailto:manikantak20004@gmail.com)
 
 I build projects around computer vision, document retrieval, and data analytics. I’m currently taking AI & Data Science training at V Cube.
 
 ## Featured projects
+
+[Portfolio source code](https://github.com/mani-korada/my-portfolio)
 
 | Project | What to try | Links |
 | --- | --- | --- |
