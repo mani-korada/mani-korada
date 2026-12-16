@@ -3,7 +3,7 @@
 **AI & ML Engineer** · B.Tech CSE (AI & ML), 2026  
 Open to entry-level AI/ML engineering and data analyst roles in India.
 
-[**LinkedIn**](https://www.linkedin.com/in/mani-kanta-korada) · [**Live Portfolio**](https://manikanta-portfolio-blue.vercel.app/) · [**Email**](mailto:manikantak20004@gmail.com)
+[![LinkedIn](assets/contact-linkedin.svg)](https://www.linkedin.com/in/mani-kanta-korada) [![Live Portfolio](assets/contact-portfolio.svg)](https://manikanta-portfolio-blue.vercel.app/) [![Email](assets/contact-email.svg)](mailto:manikantak20004@gmail.com)
 
 I build projects around computer vision, document retrieval, and data analytics. I’m currently taking AI & Data Science training at V Cube.
 
